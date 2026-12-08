@@ -1,0 +1,12 @@
+# Visual Studio が作る物（組み直せば出る）
+.vs/
+x64/
+SoundMarker/x64/
+*.vcxproj.user
+
+# 動かした時の窓の並び（PC ごとに違う）
+imgui.ini
+
+# 試しの素材（出どころを確かめていないので公開しない。手元には残す）
+test.fbx
+test.wav
